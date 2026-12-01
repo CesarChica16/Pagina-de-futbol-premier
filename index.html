@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Premier League</title>
+  <link rel="stylesheet" href="css/index.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/remixicon@4.9.1/fonts/remixicon.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+</head>
+
+<header>
+      <!-- header -->
+  <header class="header">
+    <div class="header-container">
+      <div class="brand">
+        <div class="brand-icon">
+          <img class="header__logo" src="media/logo premier league.png" alt="Premier League">
+        </div>
+      </div>
+
+      <nav class="nav">
+        <a href="#" class="nav-link active">Inicio</a>
+        <a href="#" class="nav-link">Clubes</a>
+        <a href="#" class="nav-link">Detalle de Club</a>
+        <a href="#" class="nav-link">EPL ID / Acceso</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="search-box">
+          <input type="text" placeholder="Buscar clubes, estadios...">
+        </div>
+        <button class="btn-primary">INICIAR SESIÓN</button>
+        <div class="user-avatar">
+          <img src="media/usuario.png" alt="Avatar Usuario" />
+        </div>
+      </div>
+    </div>
+</header>
+
+<body>
+
+  <!-- ================= CONTENEDOR PRINCIPAL ================= -->
+  <main class="main-wrapper">
+
+    <!-- ENCABEZADO DE SECCIÓN PRINCIPAL -->
+    <section class="page-title-banner">
+      <div class="page-title-content">
+        <div class="tag-badge">TEMPORADA 2026/27</div>
+        <h1 class="page-heading">CARTOGRAFÍA GEOGRÁFICA & COLECCIÓN TEXTIL OFICIAL</h1>
+        <p class="page-subheading">Distribución territorial de los 20 bastiones del fútbol inglés y exploración dimensional de las equipaciones oficiales certificadas por la Premier League.</p>
+      </div>
+      <div class="stat-pill-card">
+        <div class="stat-icon">🏟️</div>
+        <div>
+          <span class="stat-label">CAPACIDAD GLOBAL</span>
+          <span class="stat-number">814,260 Butacas</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 2. SECCIÓN RADAR & MAPA ================= -->
+    <section class="card grid-2col-radar">
+      <!-- Columna izquierda: Radar Geográfico -->
+      <div class="radar-interactive-col">
+        <div class="section-badge-header">
+          <span class="eyebrow-accent">RADAR GEOGRÁFICO NACIONAL</span>
+          <h2 class="section-title">TERRITORIO DE COMPETICIÓN</h2>
+          <div class="radar-toggles">
+            <span class="badge-subtle active">Gran Londres (7)</span>
+            <span class="badge-subtle">Provincias (13)</span>
+          </div>
+        </div>
+
+        <div class="map-visual-container">
+          <!-- Canvas esquemático del mapa de UK -->
+          <svg class="uk-vector-map" viewBox="0 0 500 320" fill="none">
+            <!-- Silueta simplificada de Gran Bretaña -->
+            <path d="M 230,20 C 250,50 290,70 310,110 C 330,150 300,180 320,230 C 310,260 270,270 210,265 C 180,260 170,230 190,200 C 210,180 200,130 180,90 Z" 
+                  fill="#060e20" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="3 3" opacity="0.6"/>
+            <!-- Nodos y Sedes -->
+            <g class="map-node" transform="translate(320, 90)">
+              <circle r="5" fill="#38bdf8" />
+              <circle r="9" stroke="#38bdf8" stroke-width="1" opacity="0.5" />
+              <text x="12" y="4" fill="#94a3b8" font-size="11">Noreste (2 Clubes)</text>
+            </g>
+            <g class="map-node" transform="translate(230, 140)">
+              <circle r="5" fill="#38bdf8" />
+              <text x="-95" y="4" fill="#94a3b8" font-size="11">Noroeste (4 Clubes)</text>
+            </g>
+            <g class="map-node" transform="translate(260, 190)">
+              <circle r="5" fill="#38bdf8" />
+              <text x="12" y="4" fill="#94a3b8" font-size="11">Midlands (3 Clubes)</text>
+            </g>
+            <!-- Nodo Central Destacado: Londres -->
+            <g class="map-node active-hub" transform="translate(290, 240)">
+              <circle r="7" fill="#38bdf8" />
+              <circle r="14" stroke="#38bdf8" stroke-width="1.5" class="pulse-ring" />
+              <rect x="-95" y="-12" width="90" height="22" rx="4" fill="#131b2e" stroke="#38bdf8" stroke-width="1"/>
+              <text x="-88" y="3" fill="#38bdf8" font-weight="700" font-size="10">★ GRAN LONDRES (7)</text>
+            </g>
+            <g class="map-node" transform="translate(295, 275)">
+              <circle r="5" fill="#38bdf8" />
+              <text x="12" y="4" fill="#94a3b8" font-size="11">Costa Sur (2 Clubes)</text>
+            </g>
+          </svg>
+
+          <!-- Barra de coordenadas y estado -->
+          <div class="map-footer-bar">
+            <span>• LAT: <strong>51.5074° N</strong> &nbsp;|&nbsp; LON: <strong>0.1278° W</strong></span>
+            <span class="active-count">20/20 SEDES ACTIVAS</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Columna derecha: Filtros y Datos de Región -->
+      <div class="region-stats-col">
+        <div class="filter-group">
+          <div class="filter-header">
+            <span>FILTRO REGIONAL</span>
+            <span class="total-clubs">20 Clubes</span>
+          </div>
+          <div class="pill-buttons-wrap">
+            <button class="pill-filter">Todos (20)</button>
+            <button class="pill-filter active">Gran Londres (7)</button>
+            <button class="pill-filter">Noroeste (4)</button>
+            <button class="pill-filter">Midlands (3)</button>
+            <button class="pill-filter">Noreste (2)</button>
+            <button class="pill-filter">Costa Sur (2)</button>
+          </div>
+        </div>
+
+        <div class="highlight-region-box">
+          <div class="region-sub-badge">ZONA CONCENTRADA #1</div>
+          <h3 class="region-big-title">GRAN LONDRES</h3>
+          <p class="region-teams-list">Arsenal, Chelsea, Tottenham, West Ham, Crystal Palace, Fulham y Brentford.</p>
+
+          <div class="mini-kpi-grid">
+            <div class="kpi-mini-card">
+              <span class="kpi-label">CLUBES ACTIVOS</span>
+              <span class="kpi-val highlight">07 Sedes</span>
+            </div>
+            <div class="kpi-mini-card">
+              <span class="kpi-label">AFORO ACUMULADO</span>
+              <span class="kpi-val">365,000+</span>
+            </div>
+          </div>
+
+          <div class="kpi-mini-card full-width">
+            <span class="kpi-label">CAPACIDAD PROMEDIO</span>
+            <span class="kpi-val large">52,140 Espectadores</span>
+          </div>
+
+          <button class="btn-cyan-block">EXPLORAR CLUBES DE LA REGIÓN &rarr;</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 3. SECCIÓN MUESTRARIO TEXTIL ================= -->
+    <section class="card kits-section">
+      <div class="section-badge-header">
+        <span class="eyebrow-accent">EDICIÓN INDUMENTARIA PRO MATRIX</span>
+        <h2 class="section-title">MUESTRARIO DE EQUIPACIONES OFICIALES // TEMPORADA 2026/27</h2>
+      </div>
+
+      <!-- Pestañas de Clubes -->
+      <div class="club-tabs">
+        <button class="club-btn"><span class="badge-code red">ARS</span> Arsenal FC</button>
+        <button class="club-btn"><span class="badge-code blue">CHE</span> Chelsea FC</button>
+        <button class="club-btn"><span class="badge-code darkred">LIV</span> Liverpool FC</button>
+        <button class="club-btn active"><span class="badge-code sky">MCI</span> Manchester City</button>
+        <button class="club-btn"><span class="badge-code navy">TOT</span> Tottenham Hotspur</button>
+      </div>
+
+      <div class="kit-showcase-grid">
+        <!-- Visualizador de Camiseta -->
+        <div class="kit-viewer-card">
+          <div class="kit-nav-strip">
+            <div class="kit-variants">
+              <span class="variant-pill active">Local</span>
+              <span class="variant-pill">Visitante</span>
+              <span class="variant-pill">Tercera</span>
+            </div>
+            <span class="likes-count">❤️ 4.8k</span>
+          </div>
+
+          <!-- Gráfico SVG de la camiseta de fútbol -->
+          <div class="jersey-display">
+            <svg class="jersey-svg" viewBox="0 0 300 260">
+              <!-- Camiseta Celeste Manchester City -->
+              <path d="M90,40 L125,55 C135,70 165,70 175,55 L210,40 L260,95 L225,125 L200,105 L200,240 L100,240 L100,105 L75,125 L40,95 Z" 
+                    fill="#38bdf8" stroke="#ffffff" stroke-width="2"/>
+              <!-- Cuello blanco y ribetes -->
+              <path d="M125,55 C135,75 165,75 175,55" fill="none" stroke="#ffffff" stroke-width="5"/>
+              <path d="M40,95 L75,125" stroke="#ffffff" stroke-width="4"/>
+              <path d="M260,95 L225,125" stroke="#ffffff" stroke-width="4"/>
+              <!-- Patrocinador ETIHAD -->
+              <text x="150" y="165" fill="#ffffff" font-family="'Oswald', sans-serif" font-weight="700" font-size="16" letter-spacing="2" text-anchor="middle">ETIHAD</text>
+              <text x="150" y="178" fill="#ffffff" font-family="'Inter', sans-serif" font-size="8" letter-spacing="3" text-anchor="middle">AIRWAYS</text>
+              <!-- Escudo Manchester City -->
+              <circle cx="180" cy="115" r="12" fill="#ffffff" stroke="#131b2e" stroke-width="1.5" />
+            </svg>
+          </div>
+
+          <!-- Controles de rotación 360 -->
+          <div class="rotation-bar">
+            <span>↺</span>
+            <input type="range" min="0" max="360" value="45" class="slider-control" />
+            <span>ÁNGULO 45°</span>
+          </div>
+        </div>
+
+        <!-- Ficha técnica de la equipación -->
+        <div class="kit-specs-col">
+          <div class="specs-badge">INDUMENTARIA DE COMBATE // LOCAL</div>
+          <h3 class="kit-title">MANCHESTER CITY 2026/27 HOME KIT</h3>
+          <p class="kit-desc">Diseño en el emblemático azul cielo celestial (Sky Blue) que rinde tributo a la historia y dinastía moderna de los Citizens en el Etihad Stadium, combinado con ribetes blancos y detalles monocromáticos de alta tecnología.</p>
+
+          <div class="spec-cards-list">
+            <div class="spec-card">
+              <span class="spec-icon">🛡️</span>
+              <div>
+                <strong class="spec-head">TECNOLOGÍA DE TEJIDO</strong>
+                <p class="spec-sub">Puma ULTRAWEAVE Pro Matrix</p>
+              </div>
+            </div>
+            <div class="spec-card">
+              <span class="spec-icon">♻️</span>
+              <div>
+                <strong class="spec-head">COMPOSICIÓN TEXTIL</strong>
+                <p class="spec-sub">Tejido Jacquard 100% Poliéster Reciclado DryCELL</p>
+              </div>
+            </div>
+            <div class="spec-card">
+              <span class="spec-icon">🛡️</span>
+              <div>
+                <strong class="spec-head">ESCUDO & APLICACIÓN</strong>
+                <p class="spec-sub">Detalles Termotransferidos Ultraligeros & Escudo Sellado 3D</p>
+              </div>
+            </div>
+            <div class="spec-card">
+              <span class="spec-icon">🎨</span>
+              <div>
+                <strong class="spec-head">PALETA CROMÁTICA OFICIAL</strong>
+                <p class="spec-sub">Azul Cielo (Sky Blue) / Blanco Níveo / Azul Marino</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 4. GRADA DIGITAL & COMENTARIOS ================= -->
+    <section class="card forum-section">
+      <div class="section-badge-header">
+        <span class="eyebrow-accent">GRADA DIGITAL // MODERACIÓN EN DIRECTO</span>
+        <h2 class="section-title">COMENTARIOS Y DEBATES EN VIVO DE LA AFICIÓN</h2>
+      </div>
+
+      <!-- Caja de publicación -->
+      <div class="comment-box-wrapper">
+        <div class="comment-author-bar">
+          <div class="user-chip">
+            <div class="chip-avatar">EPL</div>
+            <div>
+              <strong>Tu Cuenta Oficial EPL</strong>
+              <span class="verified-badge">VERIFICADO</span>
+            </div>
+          </div>
+          <div class="channel-filter">
+            <span>Filtrar debate por club:</span>
+            <select class="select-dropdown">
+              <option>General / Todas las Sedes</option>
+              <option>Arsenal FC</option>
+              <option>Manchester City</option>
+            </select>
+          </div>
+        </div>
+
+        <textarea class="comment-textarea" rows="3" placeholder="Escribe tu opinión sobre el partido, táctica o equipaciones..."></textarea>
+
+        <div class="comment-footer-actions">
+          <div class="rich-icons">
+            <button class="icon-tool">🖼️</button>
+            <button class="icon-tool">@</button>
+            <button class="icon-tool">😊</button>
+            <span class="char-count">0 / 280 caracteres</span>
+          </div>
+          <div class="action-btns">
+            <button class="btn-ghost">Cancelar</button>
+            <button class="btn-cyan-sm">PUBLICAR COMENTARIO</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Feed de Comentarios -->
+      <div class="feed-grid">
+        <article class="feed-card">
+          <div class="feed-user-row">
+            <div class="feed-avatar">TF</div>
+            <div>
+              <strong>@tactics_fan</strong>
+              <span class="user-role">Verificado • Hace 12 min</span>
+            </div>
+          </div>
+          <p class="feed-text">"El bloque defensivo en 4-4-2 escalonado fue clave para neutralizar las transiciones en el derbi. La cobertura de los carrileros con la nueva elástica lució impecable."</p>
+          <div class="feed-metrics">
+            <span>👍 42 votos</span>
+            <span>💬 8 respuestas</span>
+          </div>
+        </article>
+
+        <article class="feed-card">
+          <div class="feed-user-row">
+            <div class="feed-avatar blue">LD</div>
+            <div>
+              <strong>@london_derby</strong>
+              <span class="user-role subscriber">ABONADO • Hace 28 min</span>
+            </div>
+          </div>
+          <p class="feed-text">"El ambiente en las gradas fue espectacular. Mención especial al aforo completo y la rapidez de acceso al estadio con el nuevo sistema de molinetes digitales."</p>
+          <div class="feed-metrics">
+            <span>👍 89 votos</span>
+            <span>💬 19 respuestas</span>
+          </div>
+        </article>
+
+        <article class="feed-card">
+          <div class="feed-user-row">
+            <div class="feed-avatar navy">MA</div>
+            <div>
+              <strong>@midfield_anchor</strong>
+              <span class="user-role">Analista • Hace 45 min</span>
+            </div>
+          </div>
+          <p class="feed-text">"La distribución de pases progresivos en el último tercio aumentó un 24% respecto al partido previo. El juego interior del pivote generó ventajas constantes."</p>
+          <div class="feed-metrics">
+            <span>👍 61 votos</span>
+            <span>💬 14 respuestas</span>
+          </div>
+        </article>
+      </div>
+
+      <!-- Banner de Carga de Medios de la Afición -->
+      <div class="upload-callout">
+        <div class="upload-icon">📸</div>
+        <h3>COMPARTE TU EXPERIENCIA VISUAL DE PARTIDO</h3>
+        <p>Arrastra y suelta tus fotografías en la grada, detalles de tu camiseta o clips de celebraciones. Formatos admitidos: JPG, PNG, MP4 hasta 50MB.</p>
+        <button class="btn-ghost-outline">Subir Foto o Vídeo del Partido</button>
+        <button class="btn-cyan-block auto-width">PUBLICAR COMENTARIO EN EL MURO</button>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ================= 5. PIE DE PÁGINA / FOOTER ================= -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-col brand-col">
+        <div class="footer-brand">
+          <span class="cyan-dot"></span>
+          <span class="footer-brand-title">PREMIER LEAGUE</span>
+        </div>
+        <p class="footer-text">El epicentro digital oficial con cobertura exhaustiva en tiempo real, mapas tácticos de equipaciones, análisis de clubes y portal centralizado de aficionados.</p>
+        <div class="social-pills">
+          <button class="social-circle">🔗</button>
+          <button class="social-circle">🌐</button>
+          <button class="social-circle">⚙️</button>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4 class="footer-title">COMPETICIÓN</h4>
+        <ul class="footer-links">
+          <li><a href="#">Mapa Interactivo y Equipaciones</a></li>
+          <li><a href="#">Directorio Oficial de 20 Clubes</a></li>
+          <li><a href="#">Arsenal F.C. & Patrimonio Histórico</a></li>
+          <li><a href="#">Calendario de Fixtures 2026/27</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4 class="footer-title">AFICIÓN & FANTASY</h4>
+        <ul class="footer-links">
+          <li><a href="#">EPL ID / Portal de Aficionados</a></li>
+          <li><a href="#">Fantasy Premier League Oficial</a></li>
+          <li><a href="#">Estadísticas Avanzadas & xG</a></li>
+          <li><a href="#">Calendario de Fixtures 2026/27</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4 class="footer-title">LEGAL & TRANSPARENCIA</h4>
+        <ul class="footer-links">
+          <li><a href="#">Políticas de Privacidad de Datos</a></li>
+          <li><a href="#">Términos y Condiciones Generales</a></li>
+          <li><a href="#">Código de Conducta de Aficionados</a></li>
+          <li><a href="#">Calendario de Fixtures 2026/27</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom-bar">
+      <div class="sponsors">
+        <span>SOCIO PRINCIPAL: <strong>BARCLAYS</strong></span>
+        <span>BALÓN OFICIAL: <strong>NIKE</strong></span>
+        <span>CRONOMETRADOR OFICIAL: <strong>HUBLOT</strong></span>
+      </div>
+      <div class="copyright">
+        &copy; 2026 Premier League. Todos los derechos reservados.
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
